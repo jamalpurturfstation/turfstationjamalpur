@@ -80,13 +80,13 @@
 }
 
 .brand-and-pill {
-  background: #ff3b60;
+  background: #4FB62E;
   color: #ffffff;
   padding: 4px 18px;
   border-radius: 12px;
   display: inline-block;
   margin: 6px 0;
-  font-size: 45px;
+  font-size: 50px;
   font-weight: 900;
   box-shadow: 0 4px 15px rgba(255, 59, 96, 0.35);
 }
@@ -134,7 +134,7 @@
   font-size: 16px;
 
   &.red {
-    color: #ff3b60;
+    color: #4FB62E;
   }
 }
 
@@ -195,9 +195,9 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(239, 68, 68, 0.12);
-  border: 1px solid rgba(239, 68, 68, 0.3);
-  color: #f87171;
+  background: rgba(79, 182, 46, 0.12);
+  border: 1px solid rgba(79, 182, 46, 0.3);
+  color: #4FB62E;
   padding: 4px 14px;
   border-radius: 20px;
   font-size: 12px;
@@ -207,9 +207,9 @@
 .live-dot {
   width: 8px;
   height: 8px;
-  background: #ef4444;
+  background: #4FB62E;
   border-radius: 50%;
-  box-shadow: 0 0 10px #ef4444;
+  box-shadow: 0 0 10px #4FB62E;
   animation: pulseGlow 1.5s infinite ease-in-out;
 }
 
@@ -323,7 +323,7 @@
     }
 
     .tab-sub {
-      color: #ff3b60;
+      color: #4FB62E;
       font-weight: 700;
     }
   }
@@ -342,7 +342,7 @@
 }
 
 .holiday-tag {
-  background: #ff3b60;
+  background: #4FB62E;
   color: #ffffff;
   padding: 2px 8px;
   border-radius: 4px;
@@ -484,7 +484,7 @@
 }
 
 .slot-book-btn {
-  background: #ff3b60;
+  background: #4FB62E;
   color: #ffffff;
   border: none;
   padding: 8px 16px;
@@ -496,7 +496,7 @@
   align-items: center;
   gap: 4px;
   transition: all 0.2s ease;
-  box-shadow: 0 4px 12px rgba(255, 59, 96, 0.35);
+  box-shadow: 0 4px 12px rgba(79, 182, 46, 0.35);
   flex-shrink: 0;
   white-space: nowrap;
 

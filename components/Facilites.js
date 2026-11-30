@@ -10,7 +10,7 @@ const Facilites = () => {
                     <h2 className='primary-heading our-facilities__heading'>Our Facilites</h2>
                     <div className='our-facilities__content' style={{ display: 'flex', justifyContent: 'center' }}>
                         <div className='our-facilities__column' style={{ maxWidth: '600px', width: '100%' }}>
-                            <h3 className='our-facilities__list-heading'>City Turf Rajshahi Facilities</h3>
+                            <h3 className='our-facilities__list-heading'>Turf Station Jamalpur Facilities</h3>
                             <div className='our-facilities__list-wrap'>
                                 <ul className='our-facilities__list'>
                                     <li className='our-facilities__list-item our-facilities__list-item--green'>First Aid</li>

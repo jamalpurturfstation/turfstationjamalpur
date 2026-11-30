@@ -60,7 +60,7 @@ export async function GET(req) {
         ]);
 
         // Format data for easier use in frontend
-        const arenas = ["City Turf Rajshahi", "City Turf Rajshahi", "Time Up"];
+        const arenas = ["Turf Station Jamalpur", "Turf Station Jamalpur", "Time Up"];
         const summary = arenas.map(arena => {
             const income = incomeSummary.find(i => i._id === arena)?.totalIncome || 0;
             const expense = expenseSummary.find(e => e._id === arena)?.totalExpense || 0;

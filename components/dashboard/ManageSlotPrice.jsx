@@ -8,11 +8,11 @@ import { TIME_SLOTS, SLOT_BASE_PRICES, SLOT_WEEKEND_BASE_PRICES } from "@/lib/pr
 const ManageSlotPrice = () => {
     const [pricingData, setPricingData] = useState([]);
     const [loading, setLoading] = useState(true);
-    const [selectedArena, setSelectedArena] = useState("City Turf Rajshahi");
+    const [selectedArena, setSelectedArena] = useState("Turf Station Jamalpur");
     const [activeDayTab, setActiveDayTab] = useState("regular"); // "regular" | "friday" | "saturday"
 
     const [arenaPricing, setArenaPricing] = useState({
-        arenaName: "City Turf Rajshahi",
+        arenaName: "Turf Station Jamalpur",
         defaultPrice: 3000,
         timeSlots: [],
         fridayDefaultPrice: null,

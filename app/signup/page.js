@@ -90,7 +90,7 @@ export default function SignupPage() {
               Create your account
             </h3>
             <p className="primary-text signup__text">
-              City Turf Rajshahi - Premier Football Experience
+              Turf Station Jamalpur - Premier Football Experience
             </p>
 
             <form className="signup__form" onSubmit={handleSubmit}>

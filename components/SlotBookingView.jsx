@@ -36,7 +36,7 @@ import {
   TIME_SLOTS
 } from "@/lib/pricing";
 
-const ARENA_NAME = "City Turf Rajshahi";
+const ARENA_NAME = "Turf Station Jamalpur";
 
 export default function SlotBookingView() {
   const router = useRouter();
@@ -567,12 +567,12 @@ export default function SlotBookingView() {
         {/* LEFT COLUMN: HERO BRANDING & PRICING INFO */}
         <div className="brand-hero-panel">
           <div className="hero-top-tag">
-            রাজশাহী, রাজশাহী • ২৪ ঘণ্টা খোলা
+            জামালপুর, জামালপুর • ২৪ ঘণ্টা খোলা
           </div>
 
           <h1 className="hero-title">
-            সিটি টার্ফ <br />
-            <span className="brand-and-pill">রাজশাহী</span>
+            টার্ফ স্টেশন <br />
+            <span className="brand-and-pill">জামালপুর</span>
           </h1>
 
           <p className="hero-subtitle">
@@ -615,7 +615,7 @@ export default function SlotBookingView() {
             <div className="qr-icon-wrap">
               <Image
                 src={qrCodeImg}
-                alt="City Turf Rajshahi Booking QR"
+                alt="Turf Station Jamalpur Booking QR"
                 width={52}
                 height={52}
                 style={{ width: "100%", height: "100%", objectFit: "contain" }}
@@ -644,10 +644,10 @@ export default function SlotBookingView() {
           {/* MOBILE ONLY BRAND HERO HEADER (hidden on desktop like city-turf-cafe) */}
           <div className="mobile-brand-header">
             <div className="mobile-hero-tag">
-              রাজশাহী, রাজশাহী • ২৪ ঘণ্টা খোলা
+              জামালপুর, জামালপুর • ২৪ ঘণ্টা খোলা
             </div>
             <h2 className="mobile-hero-title">
-              সিটি টার্ফ <span className="mobile-brand-pill">রাজশাহী</span>
+              টার্ফ স্টেশন <span className="mobile-brand-pill">জামালপুর</span>
             </h2>
             <p className="mobile-hero-sub">
               ৭-এ-সাইড ফুটসাল গ্রাউন্ড • ডার্কলাইটে সজ্জিত

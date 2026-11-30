@@ -12,17 +12,17 @@ const ProjectsTurfs = () => {
                     <div className="projects__turf-image-wrap">
                         <Image
                             src={SkyTurf}
-                            alt='City Turf Rajshahi'
+                            alt='Turf Station Jamalpur'
                             width={500}
                             className='projects__turf-image'
                         />
                     </div>
                     <div className="projects__turf-content-wrap">
-                        <h3 className='projects__turf-heading'>City Turf Rajshahi</h3>
-                        <p className='projects__turf-location'>Rajshahi</p>
+                        <h3 className='projects__turf-heading'>Turf Station Jamalpur</h3>
+                        <p className='projects__turf-location'>Jamalpur</p>
                         <p className='projects__turf-type'>Sports Turf</p>
                         <p className='projects__turf-est'>2024</p>
-                        <p className='projects__turf-tag'>Owned & Operated by City Turf Rajshahi</p>
+                        <p className='projects__turf-tag'>Owned & Operated by Turf Station Jamalpur</p>
                     </div>
                 </div>
             </div>
