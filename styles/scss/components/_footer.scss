@@ -1,0 +1,118 @@
+.footer {
+    background: $bgc-footer;
+    padding: rem(40px) 0 rem(30px);
+    @include mq(large) {
+        padding: rem(60px) 0 rem(30px);
+    }
+
+    &__content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: rem(30px);
+
+        @media (min-width: 600px) {
+            grid-template-columns: 1fr 1fr;
+            gap: rem(30px);
+        }
+
+        @include mq(large) {
+            grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
+            gap: rem(40px);
+        }
+    }
+
+    &__column {
+        margin-top: 0;
+    }
+
+    &__logo-wrap {
+        max-width: rem(70px);
+        width: 100%;
+        @include mq(large) {
+            max-width: rem(80px);
+        }
+    }
+
+    &__logo {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+    }
+
+    &__description-wrap {
+        margin-top: rem(16px);
+    }
+    
+    &__description-text {
+        font-size: rem(14px);
+        color: #9ab4a5;
+        line-height: 1.5;
+    }
+
+    &__column-heading {
+        font-size: rem(14px);
+        font-weight: $fw-bold;
+        color: $color-gold;
+        margin-bottom: rem(16px);
+        letter-spacing: 0.5px;
+    }
+
+    &__column-nav-wrap {
+        display: flex;
+        flex-direction: column;
+        gap: rem(10px);
+    }
+
+    &__column-nav-item {
+        color: $fc-primary--white;
+        font-size: rem(14px);
+        display: inline-block;
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: $color-gold;
+            text-decoration: underline;
+        }
+    }
+
+    &__address-text {
+        color: $fc-primary--white;
+        font-size: rem(14px);
+        margin-bottom: rem(14px);
+        display: block;
+        line-height: 1.4;
+    }
+
+    &__contact-wrap {
+        display: flex;
+        align-items: center;
+        gap: rem(10px);
+        margin-bottom: rem(10px);
+    }
+
+    &__content-text {
+        color: $fc-primary--white;
+        font-size: rem(13px);
+        display: inline-block;
+    }
+
+    &__social-wrap {
+        margin-top: rem(16px);
+        display: flex;
+        align-items: center;
+        gap: rem(15px);
+    }
+
+    &__copyright {
+        margin-top: rem(40px);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: rem(20px);
+    }
+
+    &__copyright-text {
+        text-align: center;
+        color: #7d9c8e;
+        font-size: rem(13px);
+    }
+}
