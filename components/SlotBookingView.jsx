@@ -755,7 +755,7 @@ export default function SlotBookingView() {
                             <div className="slot-row-left">
                               <span className="slot-time-bold">{formattedTime}</span>
                               <span className="slot-avail-text">
-                                ফাঁকা <span className="slot-capacity">৯০ মিনিট</span>
+                                ফাঁকা <span className="slot-capacity">৮০ মিনিট</span>
                               </span>
                             </div>
 
@@ -824,7 +824,7 @@ export default function SlotBookingView() {
                               <div className="slot-row-left">
                                 <span className="slot-time-bold">{formattedTime}</span>
                                 <span className="slot-avail-text">
-                                  ফাঁকা <span className="slot-capacity">৯০ মিনিট</span>
+                                  ফাঁকা <span className="slot-capacity">৮০ মিনিট</span>
                                 </span>
                               </div>
 
@@ -894,7 +894,7 @@ export default function SlotBookingView() {
                               <div className="slot-row-left">
                                 <span className="slot-time-bold">{formattedTime}</span>
                                 <span className="slot-avail-text">
-                                  ফাঁকা <span className="slot-capacity">৯০ মিনিট</span>
+                                  ফাঁকা <span className="slot-capacity">৮০ মিনিট</span>
                                 </span>
                               </div>
 
