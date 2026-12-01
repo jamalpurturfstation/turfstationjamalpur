@@ -567,7 +567,7 @@ export default function SlotBookingView() {
         {/* LEFT COLUMN: HERO BRANDING & PRICING INFO */}
         <div className="brand-hero-panel">
           <div className="hero-top-tag">
-            জামালপুর, জামালপুর • ২৪ ঘণ্টা খোলা
+            ফোউজদারী মোড়, জামালপুর • ২৪ ঘণ্টা খোলা
           </div>
 
           <h1 className="hero-title">
@@ -575,33 +575,33 @@ export default function SlotBookingView() {
             <span className="brand-and-pill">জামালপুর</span>
           </h1>
 
-          <p className="hero-subtitle">
+          {/* <p className="hero-subtitle">
             ৭-এ-সাইড ফুটসাল গ্রাউন্ড • ডার্কলাইটে সজ্জিত
-          </p>
+          </p> */}
 
           <div className="hero-price-card">
             <div className="price-item">
-              <span>ডে-লাইট সেশন (06:00am – 04:30pm)</span>
+              <span>মর্নিং সেশন (06:00am – 10:20am)</span>
               <span className="price-dots"></span>
-              <span className="price-val">৳২০০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳২৫০০)</span></span>
+              <span className="price-val">৳১৫০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳১৭০০)</span></span>
             </div>
 
             <div className="price-item">
-              <span>গোল্ডেন আওয়ার (04:30pm – 06:00pm)</span>
+              <span>ডে সেশন (10:30am – 02:50pm)</span>
               <span className="price-dots"></span>
-              <span className="price-val">৳৩৩০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳৩৫০০)</span></span>
+              <span className="price-val">৳১৪০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳১৬০০)</span></span>
             </div>
 
             <div className="price-item">
-              <span>মুনলাইট সেশন (06:00pm – 12:00am)</span>
+              <span>ইভিনিং সেশন (03:00pm – 05:50pm)</span>
               <span className="price-dots"></span>
-              <span className="price-val">৳৩৫০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳৩৮০০)</span></span>
+              <span className="price-val">৳১৫০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳১৭০০)</span></span>
             </div>
 
             <div className="price-item">
-              <span>মিডনাইট এক্সপ্রেস (12:00am – 06:00am)</span>
+              <span>নাইট সেশন (06:00pm – 05:50am)</span>
               <span className="price-dots"></span>
-              <span className="price-val">৳৩৩০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳৩৫০০)</span></span>
+              <span className="price-val">৳২২০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳২৫০০)</span></span>
             </div>
 
             <div className="price-item">
@@ -644,7 +644,7 @@ export default function SlotBookingView() {
           {/* MOBILE ONLY BRAND HERO HEADER (hidden on desktop like city-turf-cafe) */}
           <div className="mobile-brand-header">
             <div className="mobile-hero-tag">
-              জামালপুর, জামালপুর • ২৪ ঘণ্টা খোলা
+              ফোউজদারী মোড়, জামালপুর • ২৪ ঘণ্টা খোলা
             </div>
             <h2 className="mobile-hero-title">
               টার্ফ স্টেশন <span className="mobile-brand-pill">জামালপুর</span>
