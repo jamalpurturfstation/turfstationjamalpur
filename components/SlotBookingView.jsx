@@ -525,6 +525,7 @@ export default function SlotBookingView() {
 
   // Group slots into Din (Day), Bikel (Afternoon), and Raat (Night)
   const dinSlots = [];
+  const daySlot = [];
   const bikelSlots = [];
   const raatSlots = [];
 
@@ -539,9 +540,11 @@ export default function SlotBookingView() {
       if (period === "am" && hour === 12) hour = 0;
     }
 
-    if (hour >= 6 && hour < 16) {
+    if (hour >= 6 && hour < 10) {
       dinSlots.push(item);
-    } else if (hour >= 16 && hour < 19) {
+    } else if (hour >= 10 && hour < 14) {
+      daySlot.push(item);
+    } else if (hour >= 14 && hour < 17) {
       bikelSlots.push(item);
     } else {
       raatSlots.push(item);
@@ -702,11 +705,11 @@ export default function SlotBookingView() {
             </div>
           ) : (
             <div className="time-sections-container">
-              {/* 1. DIN (DAY) SECTION */}
+              {/* 1. DIN (MORNING) SECTION */}
               <div className="time-section-block">
                 <div className="section-title-row">
-                  <span className="section-name">দিন</span>
-                  <span className="section-subinfo">6:00 am – 4:30 pm • ৳{convertToBengaliDigits(dinSamplePrice)}/স্লট</span>
+                  <span className="section-name">মর্নিং সেশন</span>
+                  <span className="section-subinfo">6:00 am – 10:30 am • ৳{convertToBengaliDigits(dinSamplePrice)}/স্লট</span>
                 </div>
 
                 <div className="slots-category-list">
@@ -781,12 +784,91 @@ export default function SlotBookingView() {
                 </div>
               </div>
 
-              {/* 2. BIKEL (AFTERNOON) SECTION */}
+              {/* 2. DIN (DAY) SECTION */}
+              <div className="time-section-block">
+                <div className="section-title-row">
+                  <span className="section-name">ডে সেশন</span>
+                  <span className="section-subinfo">10:30 am – 02:50 pm • ৳{convertToBengaliDigits(dinSamplePrice)}/স্লট</span>
+                </div>
+
+                <div className="slots-category-list">
+                  {daySlot.map((item, index) => {
+                    const priceInfo = getSlotPriceDetails(item.slot);
+                    const formattedTime = formatSlotTime(item.slot);
+                    const isBlocked = item.status === "blocked" || isMaintenanceBlockedSlot(selectedDate, item.slot);
+                    const isAvailable = !isBlocked && item.status === "available";
+                    const isBooked = !isBlocked && item.status === "booked";
+                    const isPast = !isBlocked && item.status === "past";
+                    const isToday = selectedDate === getTodayStr();
+
+                    const showTimeIndicator =
+                      isToday && index === firstAvailableDinIndex && currentTimeStr;
+
+                    return (
+                      <React.Fragment key={item.slot}>
+                        {showTimeIndicator && (
+                          <div className="current-time-indicator">
+                            <span className="current-time-badge">এখন {currentTimeStr}</span>
+                            <div className="current-time-line"></div>
+                          </div>
+                        )}
+
+                        {isPast ? (
+                          <div className="slot-row-item past">
+                            <div className="slot-row-left">
+                              <span className="slot-time-bold">{formattedTime}</span>
+                            </div>
+                            <div className="slot-row-dots"></div>
+                            <span className="past-text">শেষ</span>
+                          </div>
+                        ) : isBooked ? (
+                          <div className="slot-row-item booked">
+                            <div className="slot-row-left">
+                              <span className="slot-time-bold">{formattedTime}</span>
+                              <span className="booked-text">
+                                বুকড - {item.bookedForName || "অন্যজন"}
+                              </span>
+                            </div>
+                            <div className="slot-row-dots"></div>
+                            <span className="cross-icon">✕</span>
+                          </div>
+                        ) : (
+                          <div className="slot-row-item available">
+                            <div className="slot-row-left">
+                              <span className="slot-time-bold">{formattedTime}</span>
+                              <span className="slot-avail-text">
+                                ফাঁকা <span className="slot-capacity">৮০ মিনিট</span>
+                              </span>
+                            </div>
+
+                            <div className="slot-row-dots"></div>
+
+                            <div className="slot-row-right">
+                              <span className="slot-price-num">
+                                ৳{convertToBengaliDigits(priceInfo.finalPrice)}
+                              </span>
+                              <button
+                                type="button"
+                                className="slot-book-btn"
+                                onClick={() => handleOpenBookingModal(item)}
+                              >
+                                বুক করুন ➔
+                              </button>
+                            </div>
+                          </div>
+                        )}
+                      </React.Fragment>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* 3. BIKEL (EVENING) SECTION */}
               {bikelSlots.length > 0 && (
                 <div className="time-section-block">
                   <div className="section-title-row">
-                    <span className="section-name">বিকেল</span>
-                    <span className="section-subinfo">4:30 pm – 7:00 pm • ৳{convertToBengaliDigits(raatSamplePrice)}/স্লট</span>
+                    <span className="section-name">ইভিনিং সেশন</span>
+                    <span className="section-subinfo">3:00 pm – 5:50 pm • ৳{convertToBengaliDigits(raatSamplePrice)}/স্লট</span>
                   </div>
 
                   <div className="slots-category-list">
@@ -851,12 +933,12 @@ export default function SlotBookingView() {
                 </div>
               )}
 
-              {/* 3. RAAT (NIGHT) SECTION */}
+              {/* 4. RAAT (NIGHT) SECTION */}
               {raatSlots.length > 0 && (
                 <div className="time-section-block">
                   <div className="section-title-row">
-                    <span className="section-name">রাত</span>
-                    <span className="section-subinfo">7:00 pm – 6:00 am • ৳{convertToBengaliDigits(raatSamplePrice)}/স্লট</span>
+                    <span className="section-name">নাইট সেশন</span>
+                    <span className="section-subinfo">6:00 pm – 5:50 am • ৳{convertToBengaliDigits(raatSamplePrice)}/স্লট</span>
                   </div>
 
                   <div className="slots-category-list">
