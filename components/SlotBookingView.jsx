@@ -1030,7 +1030,7 @@ export default function SlotBookingView() {
                 </div>
               </div>
               <div className="modal-slot-subtitle">
-                📅 {formatBengaliDate(selectedDate)} ({selectedDate === getTodayStr() ? "আজ" : "স্লট"}) • ৯০ মিনিট
+                📅 {formatBengaliDate(selectedDate)} ({selectedDate === getTodayStr() ? "আজ" : "স্লট"}) • ৮০ মিনিট
               </div>
             </div>
 
